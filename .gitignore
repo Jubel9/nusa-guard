@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+.venv/
+cache/*
+!cache/optuna.db
+__pycache__/
+.DS_Store
+.env

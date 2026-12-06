@@ -1,0 +1,10 @@
+{
+ "embedding_model": "sentence-transformers/LaBSE",
+ "threshold": 0.23829707503318787,
+ "labels": {
+  "0": "normal",
+  "1": "attack"
+ },
+ "scikit-learn": "1.9.1",
+ "model_version": "v1"
+}
